@@ -26,8 +26,8 @@ export const metadata: Metadata = {
         media: '(prefers-color-scheme: dark)',
       },
       {
-        url: '/icon.png',
-        type: 'image/png',
+        url: '/icon.ico',
+        type: 'image/x-icon',
       },
     ],
     apple: '/apple-icon.png',

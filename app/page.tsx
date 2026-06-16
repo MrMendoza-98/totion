@@ -30,14 +30,14 @@ export default function Home() {
           </div>
         </div>
          {/* Imagen ilustrativa */}
-        <div className="relative aspect-square w-full max-w-md">
+        <div className="w-full max-w-md">
           <Image
             src="/construccion.png"
             alt="Ilustración de un sitio web en construcción"
-            fill
+            width={1862}
+            height={1047}
             priority
-            sizes="(max-width: 640px) 80vw, 60%"
-            className="object-contain"
+            className="h-auto w-full object-contain"
           />
         </div>
        {/* Mensaje */}

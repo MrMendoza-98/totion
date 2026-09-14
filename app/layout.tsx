@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Totion",
-  description: "Estamos construyendo algo increíble, vuelvete pronto para ver lo que es.",
+  title: "Totion | Haz que tu negocio cuente",
+  description: "Totion ayuda a negocios como el tuyo a construir una presencia digital clara, cercana y lista para crecer.",
   icons: {
     icon: [
       {
